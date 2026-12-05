@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>互联网新闻聚合 - 2026-12-05</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+            background: #f5f5f7;
+            color: #1d1d1f;
+            line-height: 1.6;
+        }
+
+        /* 顶部导航 */
+        header {
+            background: rgba(255,255,255,0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 0 24px;
+        }
+
+        .header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 56px;
+        }
+
+        .site-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1d1d1f;
+            letter-spacing: -0.3px;
+        }
+
+        .site-date {
+            font-size: 13px;
+            color: #86868b;
+        }
+
+        nav {
+            display: flex;
+            gap: 4px;
+        }
+
+        .nav-item {
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            color: #1d1d1f;
+            text-decoration: none;
+            transition: background 0.2s;
+            font-weight: 500;
+        }
+
+        .nav-item:hover {
+            background: #f5f5f7;
+        }
+
+        /* 主内容区 */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 32px 24px;
+        }
+
+        /* 分类区块 */
+        .category-section {
+            margin-bottom: 48px;
+        }
+
+        .category-header {
+            margin-bottom: 20px;
+        }
+
+        .category-header h2 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1d1d1f;
+            letter-spacing: -0.5px;
+            margin-bottom: 6px;
+        }
+
+        .category-desc {
+            font-size: 15px;
+            color: #86868b;
+        }
+
+        /* 文章网格 */
+        .articles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            gap: 16px;
+        }
+
+        /* 文章卡片 */
+        .article-card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: 1px solid rgba(0,0,0,0.06);
+        }
+
+        .article-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+        }
+
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+
+        .article-source {
+            background: #f0f0f5;
+            color: #6e6e73;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 3px 10px;
+            border-radius: 10px;
+        }
+
+        .article-time {
+            font-size: 12px;
+            color: #86868b;
+        }
+
+        .article-title {
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 1.5;
+            margin-bottom: 8px;
+        }
+
+        .article-title a {
+            color: #1d1d1f;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .article-title a:hover {
+            color: #0071e3;
+        }
+
+        .article-summary {
+            font-size: 14px;
+            color: #6e6e73;
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        /* 页脚 */
+        footer {
+            text-align: center;
+            padding: 32px 24px;
+            color: #86868b;
+            font-size: 13px;
+            border-top: 1px solid rgba(0,0,0,0.06);
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            .header-inner { flex-direction: column; height: auto; padding: 12px 0; gap: 8px; }
+            nav { flex-wrap: wrap; justify-content: center; }
+            .articles-grid { grid-template-columns: 1fr; }
+            .category-header h2 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <div>
+                <div class="site-title">📰 互联网新闻聚合</div>
+            </div>
+            <nav>
+                <a href="#互联网资讯" class="nav-item">互联网资讯</a>
+<a href="#奇思妙想" class="nav-item">奇思妙想</a>
+
+            </nav>
+            <div class="site-date">更新于 2026-12-05 14:15</div>
+        </div>
+    </header>
+
+    <main>
+        
+        <section id="互联网资讯" class="category-section">
+            <div class="category-header">
+                <h2>互联网资讯</h2>
+                <p class="category-desc">整合互联网资讯媒体，偏重于前端科技、电子硬件、手机应用。</p>
+            </div>
+            <div class="articles-grid">
+        
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-05 11:27</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261205-10108767" target="_blank" rel="noopener">黄仁勋闭门听证会文字记录：5月陪特朗普访华时曾在北京见黄乐</a>
+                    </h3>
+                    <p class="article-summary">美国众议院发布英伟达首席执行官黄仁勋的听证会证词文字记录，他在记录中承认，今年5月陪同美国总统特朗普访问中国时，曾与被指控为中国间谍的黄乐见面。法新社报道，黄仁勋星期二（12月1日）在众议院出席两场闭门听证会，众议院方面星期五（4日）发布外交事务委员会和中国问题特别委员会听证会部分文字记录，披露黄仁...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-05 11:25</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4098771042878469?f=rss" target="_blank" rel="noopener">硬氪首发丨浙大量子安全团队重构密码体系，获超亿融资，已接入国家电网</a>
+                    </h3>
+                    <p class="article-summary">图源/企业 本文约4600字，建议阅读11分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，抗量子计算密码（PQC）技术公司——杭州量安科技有限公司（下称“杭州量安”）近期已完成超亿元B轮及B+轮融资。本轮投资方包括隧道股份建元基金、中国电气装备科创基金、财通资本、三花弘道、本坚基金、台州科创、洪山资本、上...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-05 11:09</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261205-10108685" target="_blank" rel="noopener">加拿大男子驾机飞越古巴首都 投放反政权海报</a>
+                    </h3>
+                    <p class="article-summary">一架小型飞机在古巴首都哈瓦那上空投下几袋即食土豆泥，以及呼吁古巴人“独立”的传单。法新社报道，这起事件发生于当地时间星期五（12月4日），这架民用飞机当天上午哈瓦那历史中心的部分地区，也就是古巴国会大厦等地标建筑所在地。飞机机翼上画有心形图案与和平标志，在飞行期间散布西班牙语的《自由古巴人民独立宣言...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-05 10:07</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261205-10108393" target="_blank" rel="noopener">瑞典拟评估是否用欧元作为本国货币</a>
+                    </h3>
+                    <p class="article-summary">瑞典首相克里斯特松说，政府将启动研究，评估是否应该使用欧元作为本国货币。新华社报道，克里斯特松星期五（12月4日）在国会发表新政府施政纲领。他表明，在经历数年经济低迷后，提振经济是新政府首要任务之一；政府将设定经济增长目标，并成立委员会，评估采用欧元作为瑞典货币的利弊。瑞典国会11月30日投票批准克...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-05 09:56</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261205-10108362" target="_blank" rel="noopener">巴基斯坦武装分子袭击采矿工地劫持多人 包括外国人</a>
+                    </h3>
+                    <p class="article-summary">巴基斯坦西南部俾路支省发生武装分子劫持金矿事件，多人被扣为人质，包括外国公民。俾路支省是巴基斯坦最贫困的省份，长期存在分裂主义，武装分子经常袭击矿业项目和其他基础设施工程，同时指责巴国当局掠夺当地自然资源。法新社报道，俾路支省政府星期六（12月5日）发声明说，武装分子在针对查盖（Chagai）地区一...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-05 09:13</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261205-10108188" target="_blank" rel="noopener">黄仁勋下周四出席美国众议院机密听证会</a>
+                    </h3>
+                    <p class="article-summary">英伟达首席执行官黄仁勋将于下周出席美国国会众议院的机密听证会。 美国众议院情报委员会星期五（12月4日）说，黄仁勋定于10月10日出席委员会的机密听证会。这将是黄仁勋陷入婚外情丑闻后，第三次在国会作证。美国官员指控，同黄仁勋有染的前新加坡公司高管黄乐与中国情报部门有联系；北京否认此说。黄仁勋本周已出...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-05 09:09</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4098629352489990?f=rss" target="_blank" rel="noopener">9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售</a>
+                    </h3>
+                    <p class="article-summary">今日热点导览 国内金饰克价涨至1123元 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 微信读书回应大量账号被封 Anthropic将于12月21日纳入纳斯达克100指数 马斯克：人形机器人预计2027年Q4实现规模化生产 TOP3大新闻 小林制药毒保健品已致数百人死亡 日本小林制药含红...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-05 08:36</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261205-10108143" target="_blank" rel="noopener">法国巴黎今年已有逾百名助教因涉性虐儿童被停职</a>
+                    </h3>
+                    <p class="article-summary">法国官员说，自今年1月以来，首都巴黎已对100多名涉嫌性虐待的学校助教作出停职处理。法新社报道，巴黎市长格雷瓜尔（Emmanuel Grégoire）星期五（12月4日）说，自1月以来，已有281名在教室外场合照顾学童的工作人员受到停职处理，其中108人涉嫌性虐待。格雷瓜尔承诺解决自三月份自己上任以...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-05 08:10</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374930" target="_blank" rel="noopener">传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道</a>
+                    </h3>
+                    <p class="article-summary">特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本 12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已交付、已购买套件的车辆，预计需要 2 至 6 周完成开通准备...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-05 08:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261205-10108122" target="_blank" rel="noopener">消息：美军一架F-16战机在霍尔木兹海峡附近坠毁</a>
+                    </h3>
+                    <p class="article-summary">知情人士透露，一架美国F-16战斗机在霍尔木兹海峡附近坠毁，美军成功营救飞行员。两名知情人士告诉美国有线电视新闻网（CNN），这架F-16战机星期五（12月4日）坠毁在霍尔木兹海峡附近。一艘无人水面舰艇对降落在海峡的飞行员进行初步营救，随后美国空军战斗搜救特遣队将飞行员救起。事件原因尚不清楚，但消息...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-05 07:57</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261205-10108060" target="_blank" rel="noopener">美媒：巴菲特已下葬 地点未知</a>
+                    </h3>
+                    <p class="article-summary">“股神”巴菲特的儿子告诉媒体，巴菲特已经下葬，葬礼规模较小，之后会举办一场纪念活动。巴菲特于12月1日去世，享年96岁。他的儿子霍华德（Howard Buffett）告诉美联社，父亲已于星期四（3日）下葬；葬礼出席者包括巴菲特的三个孩子和在世的妹妹。 霍华德并未透露巴菲特安葬的具体地点，但称未来会举...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-05 07:48</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261205-10108112" target="_blank" rel="noopener">美国前国家安全顾问博尔顿被判六个月监禁</a>
+                    </h3>
+                    <p class="article-summary">美国总统特朗普的前国家安全顾问博尔顿，因不当处理机密信息而获判六个月监禁。现年78岁的博尔顿（John Bolton）去年10月被指控18项传输和保留绝密国防信息的罪名，他今年6月承认一项保留机密信息罪名，并同意支付225美元罚款以及没收联邦养老金。马里兰州联邦地区法院法官星期五（12月4日）判处博...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-05 07:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261205-10108052" target="_blank" rel="noopener">英伟达延发季度报告：内部财务管控存在“重大缺陷”</a>
+                    </h3>
+                    <p class="article-summary">美国晶片巨头英伟达推迟发布季度财报，称公司内部财务管控存在“重大缺陷”（material weakness）。法新社报道，英伟达星期五（12月4日）说，由于董事会正在对首席执行官黄仁勋以及潜在的出口管制违规行为进行调查，公司将无法在规定期限内，向美国证券监管机构提交截至10月25日的季度报告。英伟达...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-04 20:01</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4097828190143488?f=rss" target="_blank" rel="noopener">五一视界EC9发布无本体采集全系列产品，启动地球克隆计划W5阶段｜最前线</a>
+                    </h3>
+                    <p class="article-summary">作者｜黄楠 编辑｜袁斯来 12月4日，五一视界地球克隆计划9（EC9）大会在深圳举办。会上，五一视界创始人、董事长兼CEO李熠围绕物理AI基础设施建设，发布了AES 7 AI原生场景底座及AperData无本体采集全系列产品，并介绍SimOne 3、SimOne 4智驾仿真平台的最新进展，同时正式启...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-04 19:26</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4097811565167878?f=rss" target="_blank" rel="noopener">2026年度36氪项目推荐卓越投资人评选开启！</a>
+                    </h3>
+                    <p class="article-summary">36氪项目推荐2026年度卓越投资人榜单！ 2026年的创投市场，正在从规模扩张转向价值判断。随着一级市场回归理性，投资机构对项目的考察更加聚焦技术壁垒、产品能力与商业化进展，真正具备长期价值的项目，正成为资本关注的重点。 投资人、FA及产业从业者长期活跃在项目发现与推动的一线，既是优质项目的重要发...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-04 18:17</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4097746027037956?f=rss" target="_blank" rel="noopener">公测的《星布谷地》，藏着米哈游做一款成一款的秘密</a>
+                    </h3>
+                    <p class="article-summary">今早，米哈游新作《星布谷地》正式公测。 游戏从1号开启于下周后就是iOS免费榜榜首 很多人几年前听闻这款产品时，可能不甚在意，毕竟随着动森爆火，当年想入局生活模拟赛道的厂商数不胜数。尽管米哈游产品一款比一款强劲，不少人依旧觉得《星布谷地》可能只是其旗下低调孵化的一款产品。 但随着临近公测，《星布谷地...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-04 18:17</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4097733899912192?f=rss" target="_blank" rel="noopener">圆桌对话：预见新场景——立足当下落地痛点，共同预见未来可能性 | 36氪 2026WISE商业之王大会</a>
+                    </h3>
+                    <p class="article-summary">机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&amp;文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-04 10:39</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4097308810003457?f=rss" target="_blank" rel="noopener">36氪首发丨北大项目孵化，具身智能“大小脑”融合芯片公司完成数亿元天使轮融资</a>
+                    </h3>
+                    <p class="article-summary">作者&nbsp;|&nbsp;乔钰杰 编辑&nbsp;|&nbsp;袁斯来 本文约2900字，建议阅读7分钟 硬氪获悉，北京维泛智能科技有限公司（以下简称“维泛智能”）近日完成数亿元天使轮融资。本轮融资主要投资方包括老股东燕创集团（连续三轮投资）、乐聚系投资人，以及新股东同新汇金、中关村科学城、海棠...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-04 10:20</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4097288074249218?f=rss" target="_blank" rel="noopener">不止看资讯，更要看懂市场｜36氪企业全情报社群招募中</a>
+                    </h3>
+                    <p class="article-summary">市场信息瞬息万变，企业动态、行业变化、政策消息、热点事件……每天都有大量信息值得关注。 但真正有价值的，不只是看到信息，而是能及时获取重要动态，从海量资讯中找到值得关注的线索。 为此，36氪「企业全情报」开放社群招募，邀请关注企业发展、行业趋势和资本市场的朋友加入，一起获取市场信息、交流行业观点。 ...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-04 08:48</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374873" target="_blank" rel="noopener">MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道</a>
+                    </h3>
+                    <p class="article-summary">MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片 12 月 3 日消息，MiniMax 今日正式发布其新一代原生多模态大模型 M4，并首发上线 MiniMax Code。MiniMax 承诺将在完成内部及第三方安全评测后继续开放模型...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-04 07:48</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4097141816263681?f=rss" target="_blank" rel="noopener">8点1氪丨12306新增“不要分配静音车厢”功能；iPhone Duo被曝因破裂太多，替换屏幕和零件不够用；比特币创2年来价格新低</a>
+                    </h3>
+                    <p class="article-summary">今日热点导览 国内金饰价格反弹，再度逼近1100元关口 胖东来回应自有品牌取消DL标志 星巴克考虑并购，谋求业务版图扩张 特斯拉董事长：SpaceX与特斯拉合并谈判尚未达成协议 TOP 3大新闻 “请不要为我分配静音车厢”，12306功能上新 12月1日，有网友发文称，在12306购买高铁票时发现，...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-03 19:55</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374871" target="_blank" rel="noopener">IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场</a>
+                    </h3>
+                    <p class="article-summary">点开这篇文章的朋友，先给自己鼓个掌！ 手速在线、运气加持，今年极客公园创新大会为数不多的入场券，被你稳稳收入囊中。 这份期待，我们不敢怠慢：两天议程里，主舞台和小场深谈双线并行，内容密、选择多。为了让你不迷路、不错过真正想听的那场，我们整理好了这份参会指南。 建议先收藏，到场前再翻一遍。👇 &nbs...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-03 18:15</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4096279477109254?f=rss" target="_blank" rel="noopener">独家｜字节Seed首次分享大模型技术思考和路线</a>
+                    </h3>
+                    <p class="article-summary">文｜邓咏仪 张雨忻 编辑｜张雨忻 今年7月的Seed内部会议上，字节跳动高层明确“不蒸馏”引发关注。但他们怎样做出这个决定，有哪些考虑，并没有太多公开信息。 《智能涌现》了解到，字节跳动Seed管理层朱文佳今天在2026字节跳动奖学金活动的现场进一步回应了Seed为什么不蒸馏：一方面是难以持续，价值...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-03 17:58</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374869" target="_blank" rel="noopener">拼多多「免费送货入村」满一年 乡村市场投入初见成效</a>
+                    </h3>
+                    <p class="article-summary">作者｜李苏 编辑｜郑玄 拼多多的长期主义，在乡村物流上的投入还在持续。 11 月中旬，江西省婺源县甲路村的伞艺基地接待了四百多名前来研学的学生。这个村子制作纸伞的历史相传始于南宋咸淳年间，甲路纸伞制作技艺于 2021 年入选第五批国家级非物质文化遗产代表性项目名录。 如今每天下午，一辆快递车把村民网...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-03 14:08</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374844" target="_blank" rel="noopener">有多少企业，其实根本没学会怎么用好 AI Coding？</a>
+                    </h3>
+                    <p class="article-summary">作者｜Cynthia 编辑｜靖宇 如果要列一份最了解中国企业 AI 落地进展的人物榜单，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光，肯定算其中一个。 过去一年，他拜访了近 200 家企业。企业类型各不相同，但把 AI Coding 用进日常开发却是共同的默契。与此同时，他发现，几乎每家企业都困...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-03 08:49</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374816" target="_blank" rel="noopener">苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道</a>
+                    </h3>
+                    <p class="article-summary">DeepSeek 开源昇腾生产级推理代码，已承接实际用户流量 12 月 2 日消息，DeepSeek 宣布开源 DeepInfer 在华为昇腾平台上的生产级推理代码。此次更新覆盖算子优化、通信与内存管理、任务调度等环节。公司表示，这套方案已经在生产环境中承接 DeepSeek V4.1 Flash ...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-02 21:17</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374815" target="_blank" rel="noopener">鸿蒙的「梅特卡夫时刻」：设备破亿，鸿蒙有了更多同行者</a>
+                    </h3>
+                    <p class="article-summary">作者｜陈方圆 编辑｜靖宇 破亿之后的新变化。 提起鸿蒙，很多人会先想到华为的技术攻坚。随着鸿蒙操作系统的发展，越来越多的开发者、企业和用户也开始参与进来。而当设备规模超过一亿台之后，这些参与者的投入有了哪些变化？ 目前，搭载鸿蒙的设备已超过一亿台，能用的应用和服务有 46 万个，全球注册开发者 12...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-02 12:16</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374784" target="_blank" rel="noopener">机器人开始求签了，年轻人还想让它干点什么？</a>
+                    </h3>
+                    <p class="article-summary">具身智能正在从「少数人的玩具」，走向大众应用。作者｜Li Yuan编辑｜郑玄神明会眷顾机械臂吗？在自变量「具亮计划·全球具身智能黑客松」深圳场，我们遇到了想试一试的两位年轻人。他们的队名叫「一掷得胜」，带来的项目是「赛博求签与掷圣杯」：把潮汕民俗里的「掷杯」搬上桌面，让机械臂掷下一对月牙形的杯筊。一...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-02 08:26</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374758" target="_blank" rel="noopener">英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道</a>
+                    </h3>
+                    <p class="article-summary">英伟达联手 SpaceX 开发太空计算平台，计划 2027 年发射 英伟达宣布与 SpaceX 达成合作，双方将基于 Vera Rubin NVL72 系统开发名为 Kyber Galaxy 的太空计算基础设施，计划于 2027 年通过 SpaceX 火箭发射，为航天产业构建新一代轨道计算平台。 K...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-01 22:31</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374753" target="_blank" rel="noopener">1 颗镜头+ 1 个配件，影石用两年时间，找到运动相机的新增长曲线</a>
+                    </h3>
+                    <p class="article-summary">一个月前，我首次见到影石新一代运动相机 Ace Pro 3 时，产品经理的第一个演示动作，就让我吃了一惊： 他拿起相机，按住镜头外圈一转，直接把机身那块凸出的超广角镜头拧了下来。 要知道，从 GoPro 把相机绑上冲浪板那天起，超广角就一直长在运动相机的脸上。改变镜头形态，几乎可以算得上是「打破祖宗...</p>
+                </article>
+                </div></section>
+        <section id="奇思妙想" class="category-section">
+            <div class="category-header">
+                <h2>奇思妙想</h2>
+                <p class="category-desc">每天吸收些稀奇古怪的知识，期待引发后续的灵机一动。</p>
+            </div>
+            <div class="articles-grid">
+        
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">知乎日报</span>
+                        <span class="article-time">2026-12-05 00:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://daily.zhihu.com/story/9794442" target="_blank" rel="noopener">猫真的比蛇反应快吗？</a>
+                    </h3>
+                    <p class="article-summary">2025 年发表于《实验生物学杂志》的一项研究中[1]，科学家们使用每秒 1000 帧的高速摄像机拍摄毒蛇攻击。 为了标准化实验，研究人员使用了一种弹道凝胶，将其塑造成圆柱体并加热到 35 至 37 摄氏度，以模拟哺乳动物猎物的体温和质地 。 基于双视角重建蝮蛇捕食攻击的三维运动学 实验中，一个意外...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">知乎日报</span>
+                        <span class="article-time">2026-12-05 00:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://daily.zhihu.com/story/9794452" target="_blank" rel="noopener">如果红衣主教在闭门选教皇的过程中被团灭，那么新的教皇要怎么产生？</a>
+                    </h3>
+                    <p class="article-summary">意大利攻陷罗马后，教宗庇护九世搞出过一套应急方案。 19 世纪中叶，意大利人追求民族独立与国家统一，教皇国由于割裂了意大利南北，成为了统一运动的最大障碍。 教皇庇护九世为了维护世俗领土，转向保守专制，导致教皇国内部爆发多次起义，内忧外患之下，全靠法国军队驻军保护。 结果，教皇国在普法战争中遭了池鱼之...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">知乎日报</span>
+                        <span class="article-time">2026-12-05 00:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://daily.zhihu.com/story/9794454" target="_blank" rel="noopener">人类有两个肺，为什么没有进化成一个肺一个鳃？</a>
+                    </h3>
+                    <p class="article-summary">【简短版】 因为鳃（gills）会帮倒忙，毁掉肺（lungs）的工作。 所以多数生物，都是二选一的：留鳃不留肺，或留肺不留鳃... （极少数鳃肺共存的动物，肺鱼或蝾螈啥的，最后说） 【太长不看版】 只用鳃（gills）呼吸的动物：只有一个体循环（systemic circulation） 如上图，只...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">知乎日报</span>
+                        <span class="article-time">2026-12-05 00:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://daily.zhihu.com/story/9794458" target="_blank" rel="noopener">为什么波特曼的中庭式酒店建筑被淘汰了？</a>
+                    </h3>
+                    <p class="article-summary">一方面是新一代的酒店更追求经济效益，绝大部分酒店都不需要这样昂贵而无实际价值的“奇观式”结构，另一方面，现代的建筑设计更多元、灵活，倡导建筑与街区的共享和融合，而非建造一个内向的“城中之城”。 这个问题下面有些回答误解了题主的意思，中庭作为一个建筑结构肯定会一直存在下去，但“波特曼式的巨型酒店中庭”...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-04 18:39</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/120038" target="_blank" rel="noopener">本周看什么 | 最近值得一看的 9 部作品</a>
+                    </h3>
+                    <p class="article-summary">☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-04 14:48</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/119145" target="_blank" rel="noopener">怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本</a>
+                    </h3>
+                    <p class="article-summary">为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-04 11:06</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/119956" target="_blank" rel="noopener">为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器</a>
+                    </h3>
+                    <p class="article-summary">为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-04 08:30</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/119998" target="_blank" rel="noopener">派早报：微信适配液态玻璃和 iPhone Duo 等</a>
+                    </h3>
+                    <p class="article-summary">Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-03 22:05</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/119984" target="_blank" rel="noopener">又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊</a>
+                    </h3>
+                    <p class="article-summary">又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ...查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-03 20:14</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/119988" target="_blank" rel="noopener">新玩意 257｜少数派的编辑们最近买了啥？</a>
+                    </h3>
+                    <p class="article-summary">编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-03 12:01</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/119957" target="_blank" rel="noopener">Oura Ring 5 体验：一枚替代不了手表的戒指</a>
+                    </h3>
+                    <p class="article-summary">设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-03 07:35</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/119930" target="_blank" rel="noopener">派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等</a>
+                    </h3>
+                    <p class="article-summary">OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-02 17:31</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/119918" target="_blank" rel="noopener">一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框</a>
+                    </h3>
+                    <p class="article-summary">告新版运行对话框和新版搜索即将推送，但如果你不打算等……查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-02 14:55</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/84574" target="_blank" rel="noopener">入门到精通：从今天开始成为感冒专家</a>
+                    </h3>
+                    <p class="article-summary">感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。查看全文</p>
+                </article>
+                </div></section>
+    </main>
+
+    <footer>
+        <p>互联网新闻聚合 · 2026-12-05 · 数据来源：36Kr / 虎嗅 / 少数派 等</p>
+    </footer>
+</body>
+</html>
