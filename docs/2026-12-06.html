@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>互联网新闻聚合 - 2026-12-06</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+            background: #f5f5f7;
+            color: #1d1d1f;
+            line-height: 1.6;
+        }
+
+        /* 顶部导航 */
+        header {
+            background: rgba(255,255,255,0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 0 24px;
+        }
+
+        .header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 56px;
+        }
+
+        .site-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1d1d1f;
+            letter-spacing: -0.3px;
+        }
+
+        .site-date {
+            font-size: 13px;
+            color: #86868b;
+        }
+
+        nav {
+            display: flex;
+            gap: 4px;
+        }
+
+        .nav-item {
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            color: #1d1d1f;
+            text-decoration: none;
+            transition: background 0.2s;
+            font-weight: 500;
+        }
+
+        .nav-item:hover {
+            background: #f5f5f7;
+        }
+
+        /* 主内容区 */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 32px 24px;
+        }
+
+        /* 分类区块 */
+        .category-section {
+            margin-bottom: 48px;
+        }
+
+        .category-header {
+            margin-bottom: 20px;
+        }
+
+        .category-header h2 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1d1d1f;
+            letter-spacing: -0.5px;
+            margin-bottom: 6px;
+        }
+
+        .category-desc {
+            font-size: 15px;
+            color: #86868b;
+        }
+
+        /* 文章网格 */
+        .articles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            gap: 16px;
+        }
+
+        /* 文章卡片 */
+        .article-card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: 1px solid rgba(0,0,0,0.06);
+        }
+
+        .article-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+        }
+
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+
+        .article-source {
+            background: #f0f0f5;
+            color: #6e6e73;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 3px 10px;
+            border-radius: 10px;
+        }
+
+        .article-time {
+            font-size: 12px;
+            color: #86868b;
+        }
+
+        .article-title {
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 1.5;
+            margin-bottom: 8px;
+        }
+
+        .article-title a {
+            color: #1d1d1f;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .article-title a:hover {
+            color: #0071e3;
+        }
+
+        .article-summary {
+            font-size: 14px;
+            color: #6e6e73;
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        /* 页脚 */
+        footer {
+            text-align: center;
+            padding: 32px 24px;
+            color: #86868b;
+            font-size: 13px;
+            border-top: 1px solid rgba(0,0,0,0.06);
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            .header-inner { flex-direction: column; height: auto; padding: 12px 0; gap: 8px; }
+            nav { flex-wrap: wrap; justify-content: center; }
+            .articles-grid { grid-template-columns: 1fr; }
+            .category-header h2 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <div>
+                <div class="site-title">📰 互联网新闻聚合</div>
+            </div>
+            <nav>
+                <a href="#互联网资讯" class="nav-item">互联网资讯</a>
+<a href="#奇思妙想" class="nav-item">奇思妙想</a>
+
+            </nav>
+            <div class="site-date">更新于 2026-12-06 13:59</div>
+        </div>
+    </header>
+
+    <main>
+        
+        <section id="互联网资讯" class="category-section">
+            <div class="category-header">
+                <h2>互联网资讯</h2>
+                <p class="category-desc">整合互联网资讯媒体，偏重于前端科技、电子硬件、手机应用。</p>
+            </div>
+            <div class="articles-grid">
+        
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-06 11:49</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261206-10112070" target="_blank" rel="noopener">美中情局局长：普京短期内无意就俄乌战争寻求外交解决方案</a>
+                    </h3>
+                    <p class="article-summary">美国中央情报局局长拉特克利夫认为，俄罗斯总统普京至少要到明年春季，才可能考虑通过外交途径结束俄乌战争。 路透社报道，拉特克利夫星期六（12月5日）在加利福尼亚州出席里根国防论坛时说，俄罗斯准备在整个冬季继续作战，而美国情报显示，乌克兰有能力在未来数月坚守现有阵地。但他指出，随着越来越多俄罗斯民众目睹...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-06 11:14</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261206-10111832" target="_blank" rel="noopener">韩国行政安全部长提名人曾发表歧视新加坡族群言论 公开道歉</a>
+                    </h3>
+                    <p class="article-summary">韩国行政安全部长提名人韩俊镐过去曾称新加坡是全球“最肮脏种族”聚居地，星期天为有关言论道歉。现年52岁的韩俊镐（Han Jun-ho）曾任电视新闻主播，现为国会议员。他获韩国总统李在明提名出任行政安全部长，主管公共安全及扶助外籍居民等政策。韩国媒体星期五（11月4日）报道，韩俊镐2011年接受韩国文...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-06 10:06</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261206-10111650" target="_blank" rel="noopener">伊朗战争消耗美国军备 赫格塞斯促国会支持1.5万亿美元军费预算</a>
+                    </h3>
+                    <p class="article-summary">美国战争部长赫格塞斯敦促国会批准总统特朗普提出的1万5000亿美元军费预算，以扩充美国军火库存及军工生产能力。与此同时，美国国会议员正寻求达成协议，以避免联邦政府下周停摆，协议可能纳入限制美国对伊朗军事行动的条款。 赫格塞斯星期六（12月5日）在加利福尼亚州出席里根国防论坛时说，鉴于伊朗战争及其他冲...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-06 09:27</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261206-10111576" target="_blank" rel="noopener">巴西总统卢拉接受皮肤癌切除手术</a>
+                    </h3>
+                    <p class="article-summary">巴西总统卢拉星期六接受手术，切除右臂的皮肤癌病灶及眼睑多余皮肤。法新社报道，81岁的卢拉星期六（12月5日）在圣保罗的西里奥-利巴内斯医院接受手术。院方发表声明说，两项手术均顺利完成，未出现并发症，卢拉将于星期一（7日）恢复工作。 卢拉右臂的病灶属于基底细胞病变。美国皮肤病学会指出，这类皮肤癌通常较...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-06 09:19</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261206-10111507" target="_blank" rel="noopener">澳洲东部海域发生鲨鱼袭击事件 搜救人员发现人体残骸</a>
+                    </h3>
+                    <p class="article-summary">澳大利亚东部海域发生鲨鱼袭击事件，一名20多岁的冲浪男子失踪。警方在搜救过程中发现人体残骸及疑似属于失踪男子的冲浪板碎片。 法新社报道，事发地点是澳洲新南威尔士州纳鲁马的手帕海滩（Handkerchief Beach），距离悉尼以南约400公里。 当地警方星期天（12月6日）发表声明说，这名男子当天...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-06 09:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4099771664581636?f=rss" target="_blank" rel="noopener">36氪首发丨前LV高管做智能穿戴饰品品牌，获希扬资本投资</a>
+                    </h3>
+                    <p class="article-summary">图源/企业 本文约2100字，建议阅读5分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，智能穿戴公司蓝戒科技（品牌Riingvo）近期已完成千万级别天使轮融资，投资方为希扬资本。本轮资金将主要用于产品研发、产能升级，以及AI能力的持续打磨和品牌建设。 Riingvo是一家面向女性的新一代智能饰品品牌，以“...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-06 09:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4097714827166729?f=rss" target="_blank" rel="noopener">清华系具身智能公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发</a>
+                    </h3>
+                    <p class="article-summary">作者｜黄楠 编辑｜袁斯来 硬氪获悉，具身智能公司「鹿明机器人」近日完成数亿元A+轮融资，本轮由中泰资本、锡洲国际、柯力传感、盛堃投资、雄安未来产业基金等投资方联合投资。资金将主要用于机器人技能生产系统研发、机器人本体量产与新产品开发，以及高价值产业场景的规模化拓展。 从本轮投资方结构来看，当中涵盖了...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-06 08:43</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261206-10111486" target="_blank" rel="noopener">邦迪海滩枪击案将满一周年 澳洲总理吁加强打击反犹主义</a>
+                    </h3>
+                    <p class="article-summary">澳大利亚悉尼邦迪海滩枪击案即将满一周年，总理阿尔巴尼斯坦言，政府和社会仍须付出更多努力打击反犹主义。 阿尔巴尼斯星期天（12月6日）接受澳大利亚广播公司访问时说，在打击反犹主义方面，做得再多也不够，政府和社会都应探讨如何做得更好。他说：“反犹主义存在已久，但反犹主义有所抬头，澳洲犹太人仅仅因为自己的...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-06 08:38</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374941" target="_blank" rel="noopener">AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元</a>
+                    </h3>
+                    <p class="article-summary">Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学 12 月 6 日消息，Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发布了一份声明，介绍了密码学领域的最新进展。 声明称，在最近几个月里，Ant...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-06 08:34</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261206-10111461" target="_blank" rel="noopener">法国明年将对俄罗斯公民发放的旅游签证减半</a>
+                    </h3>
+                    <p class="article-summary">法国将进一步收紧对俄罗斯公民的签证政策，明年发放给俄罗斯公民的旅游签证数量将比去年减少一半。 法新社报道，法国外交部长巴罗星期六（12月5日）访问爱沙尼亚与俄罗斯接壤的纳尔瓦市时告诉记者，法国将加强管控俄罗斯外交官在申根区内的流动，并在2025年至2027年间将发放给俄罗斯公民的旅游签证数量减半。 ...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-06 08:03</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261206-10111418" target="_blank" rel="noopener">枪杀13人美军前精神科医生伏法 美军65年来首次执行死刑</a>
+                    </h3>
+                    <p class="article-summary">2009年在美国得克萨斯州军事基地制造大规模枪击案、导致13人死亡的前陆军心理医生哈桑，星期六遭枪决。这是美国军方65年来首次执行死刑。 法新社报道，美国陆军发表声明说，哈桑（Nidal Hasan）于美国中部时间星期六（12月5日）下午1时17分（新加坡时间6日凌晨3时）被宣告死亡。他临刑前未发表...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-06 07:25</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261206-10111359" target="_blank" rel="noopener">AI技术威胁互联网加密安全 美国科技巨头加速采用新加密标准</a>
+                    </h3>
+                    <p class="article-summary">美国两大人工智能（AI）企业Anthropic和OpenAI宣布，将加快为旗下商用及内部使用的AI模型部署安全防护措施，防止这些模型被用于攻击保障互联网数据安全的加密系统。 路透社报道，两家公司星期六（12月5日）发表联合声明说，它们在测试过程中发现现有加码技术存在漏洞，但这些漏洞目前尚未对公众构成...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-06 07:11</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261206-10111340" target="_blank" rel="noopener">分离主义武装袭击巴基斯坦金铜矿 三名外国人及五名巴国平民遇害</a>
+                    </h3>
+                    <p class="article-summary">巴基斯坦西南部俾路支省一座大型金铜矿遭分离主义武装分子袭击，三名外国公民及五名巴基斯坦平民遇害。法新社报道，巴基斯坦当局星期六（12月5日）说，分离主义武装分子袭击雷科迪克（Reko Diq）矿区并挟持人质。巴基斯坦军方展开应对行动，七名武装分子及一名士兵死亡。巴基斯坦外交部证实，遇害的外国公民包括...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-05 22:16</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374938" target="_blank" rel="noopener">刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27</a>
+                    </h3>
+                    <p class="article-summary">作者｜Moonshot 编辑｜ 靖宇 当 AI 可以在几分钟内生成一段以假乱真的视频，相机还需要解决什么问题？ 当拍摄、剪辑乃至内容创意的门槛都在下降，专业创作者又该如何建立自己的竞争力？ 过去十几年，消费级影像设备的技术演进，大多围绕着如何让人拍得更好展开。从手机的计算摄影，到运动相机的防抖技术，...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-05 20:32</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4099304593163523?f=rss" target="_blank" rel="noopener">昂跑想把LightSpray从精英跑鞋做成规模生意｜最前线</a>
+                    </h3>
+                    <p class="article-summary">12月3日，昂跑（On）在上海世博展览馆举办的2026上海体博会上展示了LightSpray技术，并推出两款上海限定配色产品：LightSpray Cloudboom Strike 2和LightSpray Cloudmonster 3 Hyper。前者面向马拉松竞速，后者针对长距离训练。两款产品均...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-05 20:20</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4096018274468613?f=rss" target="_blank" rel="noopener">半年股价大涨40%，国产「中女」品牌都想活成它</a>
+                    </h3>
+                    <p class="article-summary">作者｜贺哲馨 编辑｜乔芊 寒潮中的另类 2026年行到尾声，时尚奢侈行业的融资气候和股价表现平平，但有一个品牌绝非并非其中之一。 Reformation在今年7月上市，这家主打美式复古时尚的女装品牌至今股价上涨了约40%，最新市值约为12亿美元。 相比科技公司，这一点市值显然不够看，但对比一下仅五年...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-05 16:44</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374937" target="_blank" rel="noopener">20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云</a>
+                    </h3>
+                    <p class="article-summary">作者｜Cynthia 编辑｜郑玄 围绕 Agent 重构一切。 20 年前，2006 年的春天。在那个还以自建机房为主流的年代里，亚马逊云科技推出了 Amazon S3，几个月后，Amazon EC2 也正式上线。 在当时看来，这两项服务做了一项突破性的尝试：把存储和计算从企业自己的数据中心里抽离出...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-05 16:42</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374936" target="_blank" rel="noopener">用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布</a>
+                    </h3>
+                    <p class="article-summary">排序按照拼音/英文首字母顺序 过去几年，科技圈最大的变化，不是某个产品或某项技术，而是大家创新的方式变了。 到 2026 年，AI 早就不只是一项技术。一个产品最后长成什么样，一家公司怎么分工、协作，甚至怎么拍板，都得先问问 AI。 AI 进了写字楼，也进了车间、驾驶舱和手术室。它被装进机器人的身体...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-05 16:38</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374935" target="_blank" rel="noopener">豆包工作 AI 同事发布：Agent 进企业，换了一种方式</a>
+                    </h3>
+                    <p class="article-summary">作者｜万户 12 月 3 日，豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。9 月 15 日小范围发布的时候，这款产品还叫「豆包工作伙伴」，过去两个多月里已有千余家企业参与试用，并陆续入职元气森林、韵达、名创优品、博世中国等企业。 这也是在 Anthropic 推出团队智能体 Cl...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-05 11:25</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4098771042878469?f=rss" target="_blank" rel="noopener">硬氪首发丨浙大量子安全团队重构密码体系，获超亿融资，已接入国家电网</a>
+                    </h3>
+                    <p class="article-summary">图源/企业 本文约4600字，建议阅读11分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，抗量子计算密码（PQC）技术公司——杭州量安科技有限公司（下称“杭州量安”）近期已完成超亿元B轮及B+轮融资。本轮投资方包括隧道股份建元基金、中国电气装备科创基金、财通资本、三花弘道、本坚基金、台州科创、洪山资本、上...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-05 09:09</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4098629352489990?f=rss" target="_blank" rel="noopener">9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售</a>
+                    </h3>
+                    <p class="article-summary">今日热点导览 国内金饰克价涨至1123元 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 微信读书回应大量账号被封 Anthropic将于12月21日纳入纳斯达克100指数 马斯克：人形机器人预计2027年Q4实现规模化生产 TOP3大新闻 小林制药毒保健品已致数百人死亡 日本小林制药含红...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-05 08:10</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374930" target="_blank" rel="noopener">传特斯拉 FSD 在华开推，售价 6.4 万元；特朗普再次力挺黄仁勋；抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体｜极客早知道</a>
+                    </h3>
+                    <p class="article-summary">特斯拉公布中国辅助驾驶套件适用车型，涉及 10 个版本 12 月 4 日，特斯拉中国官网更新「特斯拉辅助驾驶套件」适用车型名单，覆盖部分 Model 3、Model Y、Model S 和 Model X，共 10 个车型版本。符合条件且已交付、已购买套件的车辆，预计需要 2 至 6 周完成开通准备...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-04 20:01</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4097828190143488?f=rss" target="_blank" rel="noopener">五一视界EC9发布无本体采集全系列产品，启动地球克隆计划W5阶段｜最前线</a>
+                    </h3>
+                    <p class="article-summary">作者｜黄楠 编辑｜袁斯来 12月4日，五一视界地球克隆计划9（EC9）大会在深圳举办。会上，五一视界创始人、董事长兼CEO李熠围绕物理AI基础设施建设，发布了AES 7 AI原生场景底座及AperData无本体采集全系列产品，并介绍SimOne 3、SimOne 4智驾仿真平台的最新进展，同时正式启...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-04 19:26</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4097811565167878?f=rss" target="_blank" rel="noopener">2026年度36氪项目推荐卓越投资人评选开启！</a>
+                    </h3>
+                    <p class="article-summary">36氪项目推荐2026年度卓越投资人榜单！ 2026年的创投市场，正在从规模扩张转向价值判断。随着一级市场回归理性，投资机构对项目的考察更加聚焦技术壁垒、产品能力与商业化进展，真正具备长期价值的项目，正成为资本关注的重点。 投资人、FA及产业从业者长期活跃在项目发现与推动的一线，既是优质项目的重要发...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-04 18:17</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4097746027037956?f=rss" target="_blank" rel="noopener">公测的《星布谷地》，藏着米哈游做一款成一款的秘密</a>
+                    </h3>
+                    <p class="article-summary">今早，米哈游新作《星布谷地》正式公测。 游戏从1号开启于下周后就是iOS免费榜榜首 很多人几年前听闻这款产品时，可能不甚在意，毕竟随着动森爆火，当年想入局生活模拟赛道的厂商数不胜数。尽管米哈游产品一款比一款强劲，不少人依旧觉得《星布谷地》可能只是其旗下低调孵化的一款产品。 但随着临近公测，《星布谷地...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-04 18:17</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4097733899912192?f=rss" target="_blank" rel="noopener">圆桌对话：预见新场景——立足当下落地痛点，共同预见未来可能性 | 36氪 2026WISE商业之王大会</a>
+                    </h3>
+                    <p class="article-summary">机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&amp;文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-04 08:48</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374873" target="_blank" rel="noopener">MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道</a>
+                    </h3>
+                    <p class="article-summary">MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片 12 月 3 日消息，MiniMax 今日正式发布其新一代原生多模态大模型 M4，并首发上线 MiniMax Code。MiniMax 承诺将在完成内部及第三方安全评测后继续开放模型...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-03 19:55</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374871" target="_blank" rel="noopener">IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场</a>
+                    </h3>
+                    <p class="article-summary">点开这篇文章的朋友，先给自己鼓个掌！ 手速在线、运气加持，今年极客公园创新大会为数不多的入场券，被你稳稳收入囊中。 这份期待，我们不敢怠慢：两天议程里，主舞台和小场深谈双线并行，内容密、选择多。为了让你不迷路、不错过真正想听的那场，我们整理好了这份参会指南。 建议先收藏，到场前再翻一遍。👇 &nbs...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-03 17:58</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374869" target="_blank" rel="noopener">拼多多「免费送货入村」满一年 乡村市场投入初见成效</a>
+                    </h3>
+                    <p class="article-summary">作者｜李苏 编辑｜郑玄 拼多多的长期主义，在乡村物流上的投入还在持续。 11 月中旬，江西省婺源县甲路村的伞艺基地接待了四百多名前来研学的学生。这个村子制作纸伞的历史相传始于南宋咸淳年间，甲路纸伞制作技艺于 2021 年入选第五批国家级非物质文化遗产代表性项目名录。 如今每天下午，一辆快递车把村民网...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-03 14:08</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/374844" target="_blank" rel="noopener">有多少企业，其实根本没学会怎么用好 AI Coding？</a>
+                    </h3>
+                    <p class="article-summary">作者｜Cynthia 编辑｜靖宇 如果要列一份最了解中国企业 AI 落地进展的人物榜单，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光，肯定算其中一个。 过去一年，他拜访了近 200 家企业。企业类型各不相同，但把 AI Coding 用进日常开发却是共同的默契。与此同时，他发现，几乎每家企业都困...</p>
+                </article>
+                </div></section>
+        <section id="奇思妙想" class="category-section">
+            <div class="category-header">
+                <h2>奇思妙想</h2>
+                <p class="category-desc">每天吸收些稀奇古怪的知识，期待引发后续的灵机一动。</p>
+            </div>
+            <div class="articles-grid">
+        
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">知乎日报</span>
+                        <span class="article-time">2026-12-06 00:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://daily.zhihu.com/story/9794460" target="_blank" rel="noopener">自然界中为什么没有带咸味的可食用植物？</a>
+                    </h3>
+                    <p class="article-summary">问题完全不成立。长得像盐结晶、吃起来也像盐的植物是存在的。在食盐被官府垄断、盐近乎成为奢侈品的中国古代，长期处在饥饿和贫困中的古人同样是有着丰富的筛选植物咸味剂经验的。 漆树科的盐肤木（Rhus chinensis Mill.）是最符合这个描述的植物。果实外层有着一层非常像食盐的白色的结晶状物质，吃...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">知乎日报</span>
+                        <span class="article-time">2026-12-06 00:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://daily.zhihu.com/story/9794462" target="_blank" rel="noopener">山东威海发现加拿大飞来的干饭雪雁，威海不是号称雪窝子吗？为啥候鸟会选择在这过冬？</a>
+                    </h3>
+                    <p class="article-summary">人在威海，刚飘雪花。 首先必须给威海正名， 威海这地不冷，但威海不冷不大可能。 这真的没瞎说， 你要是单看气温， 威海三面环海，受海洋影响比较大。 冬季最冷的阶段 -5°C 左右，极端点也就 -10°C 上下， 真不算冷。 但是每年都有大量可爱的游客信了天气预报的鬼话， 穿个线衣露着大腿就跑海边打卡...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">知乎日报</span>
+                        <span class="article-time">2026-12-06 00:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://daily.zhihu.com/story/9794466" target="_blank" rel="noopener">古代没有各种科技与狠活，食物真的都是纯天然的吗？</a>
+                    </h3>
+                    <p class="article-summary">明代“良心商家”往酒里加砒霜，对，就是三氧化二砷，送武大郎上路的那个。加了之后，不但入口有灼烧感，砒霜还能跟酒精里的杂质结合产生沈淀，让浑浊的酒变得清澈透亮。这是把毒药当净水器用了。代价嘛，就是慢性中毒。客人喝完手脚麻木，皮肤发青，但酒客们往往觉得还是自己酒量不行，属于是没喝之前，我是地球的，喝了之...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">知乎日报</span>
+                        <span class="article-time">2026-12-06 00:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://daily.zhihu.com/story/9794474" target="_blank" rel="noopener">海南省有哪些冷知识？</a>
+                    </h3>
+                    <p class="article-summary">八十年代的时候，曾经有一伙儋州（当时叫儋县）汉族，爱好吃猪肉、喝大酒、抽大烟，搞宗族祠堂祖先崇拜，崇拜“追猪元帅”，解放前还爱好开银趴（指当地“夜游”活动，未婚的，或者已婚的男女各一群人，互相配对成功后进行生命的大和谐。配对关系不必固定为一人，男人或者女人，都可以和其他几人、几十人配对） 这伙人原本...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-05 17:01</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/prime/story/inside-release-notes-261205" target="_blank" rel="noopener">具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证</a>
+                    </h3>
+                    <p class="article-summary">[......]查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-05 15:57</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/120053" target="_blank" rel="noopener">浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款</a>
+                    </h3>
+                    <p class="article-summary">我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-04 18:39</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/120038" target="_blank" rel="noopener">本周看什么 | 最近值得一看的 9 部作品</a>
+                    </h3>
+                    <p class="article-summary">☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-04 14:48</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/119145" target="_blank" rel="noopener">怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本</a>
+                    </h3>
+                    <p class="article-summary">为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-04 11:06</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/119956" target="_blank" rel="noopener">为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器</a>
+                    </h3>
+                    <p class="article-summary">为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-04 08:30</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/119998" target="_blank" rel="noopener">派早报：微信适配液态玻璃和 iPhone Duo 等</a>
+                    </h3>
+                    <p class="article-summary">Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-03 22:05</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/119984" target="_blank" rel="noopener">又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊</a>
+                    </h3>
+                    <p class="article-summary">又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ...查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-03 20:14</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/119988" target="_blank" rel="noopener">新玩意 257｜少数派的编辑们最近买了啥？</a>
+                    </h3>
+                    <p class="article-summary">编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-03 12:01</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/119957" target="_blank" rel="noopener">Oura Ring 5 体验：一枚替代不了手表的戒指</a>
+                    </h3>
+                    <p class="article-summary">设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-03 07:35</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/119930" target="_blank" rel="noopener">派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等</a>
+                    </h3>
+                    <p class="article-summary">OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。查看全文</p>
+                </article>
+                </div></section>
+    </main>
+
+    <footer>
+        <p>互联网新闻聚合 · 2026-12-06 · 数据来源：36Kr / 虎嗅 / 少数派 等</p>
+    </footer>
+</body>
+</html>
