@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>互联网新闻聚合 - 2026-12-12</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+            background: #f5f5f7;
+            color: #1d1d1f;
+            line-height: 1.6;
+        }
+
+        /* 顶部导航 */
+        header {
+            background: rgba(255,255,255,0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 0 24px;
+        }
+
+        .header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 56px;
+        }
+
+        .site-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1d1d1f;
+            letter-spacing: -0.3px;
+        }
+
+        .site-date {
+            font-size: 13px;
+            color: #86868b;
+        }
+
+        nav {
+            display: flex;
+            gap: 4px;
+        }
+
+        .nav-item {
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            color: #1d1d1f;
+            text-decoration: none;
+            transition: background 0.2s;
+            font-weight: 500;
+        }
+
+        .nav-item:hover {
+            background: #f5f5f7;
+        }
+
+        /* 主内容区 */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 32px 24px;
+        }
+
+        /* 分类区块 */
+        .category-section {
+            margin-bottom: 48px;
+        }
+
+        .category-header {
+            margin-bottom: 20px;
+        }
+
+        .category-header h2 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1d1d1f;
+            letter-spacing: -0.5px;
+            margin-bottom: 6px;
+        }
+
+        .category-desc {
+            font-size: 15px;
+            color: #86868b;
+        }
+
+        /* 文章网格 */
+        .articles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            gap: 16px;
+        }
+
+        /* 文章卡片 */
+        .article-card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: 1px solid rgba(0,0,0,0.06);
+        }
+
+        .article-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+        }
+
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+
+        .article-source {
+            background: #f0f0f5;
+            color: #6e6e73;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 3px 10px;
+            border-radius: 10px;
+        }
+
+        .article-time {
+            font-size: 12px;
+            color: #86868b;
+        }
+
+        .article-title {
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 1.5;
+            margin-bottom: 8px;
+        }
+
+        .article-title a {
+            color: #1d1d1f;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .article-title a:hover {
+            color: #0071e3;
+        }
+
+        .article-summary {
+            font-size: 14px;
+            color: #6e6e73;
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        /* 页脚 */
+        footer {
+            text-align: center;
+            padding: 32px 24px;
+            color: #86868b;
+            font-size: 13px;
+            border-top: 1px solid rgba(0,0,0,0.06);
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            .header-inner { flex-direction: column; height: auto; padding: 12px 0; gap: 8px; }
+            nav { flex-wrap: wrap; justify-content: center; }
+            .articles-grid { grid-template-columns: 1fr; }
+            .category-header h2 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <div>
+                <div class="site-title">📰 互联网新闻聚合</div>
+            </div>
+            <nav>
+                <a href="#互联网资讯" class="nav-item">互联网资讯</a>
+<a href="#奇思妙想" class="nav-item">奇思妙想</a>
+
+            </nav>
+            <div class="site-date">更新于 2026-12-12 21:49</div>
+        </div>
+    </header>
+
+    <main>
+        
+        <section id="互联网资讯" class="category-section">
+            <div class="category-header">
+                <h2>互联网资讯</h2>
+                <p class="category-desc">整合互联网资讯媒体，偏重于前端科技、电子硬件、手机应用。</p>
+            </div>
+            <div class="articles-grid">
+        
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-12 21:30</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261212-10145701" target="_blank" rel="noopener">两名机师坠机丧命 乌干达从索马里撤离空军人员</a>
+                    </h3>
+                    <p class="article-summary">两名乌干达机师在索马里发生的直升机坠毁事故中丧命后，乌干达军方宣布，正从这个非洲之角国家撤回空军人员。这起星期五（12月11日）发生在索马里西南部城市拜多阿（Baidoa）附近的索马里军用直升机坠毁事故，共造成11人死亡，包括这两名乌干达机师在内。索马里国防部长说，事故是由“引擎故障”引起的。事发不...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-12 21:26</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261212-10145465" target="_blank" rel="noopener">期限临近数小时前参院通过拨款法案 美国政府避免停摆</a>
+                    </h3>
+                    <p class="article-summary">（华盛顿综合电）美国参议院赶在政府拨款期限截止前数小时，批准了众议院已通过的短期拨款法案，让大多数联邦机构有经费维持运作至明年3月19日，避免政府停摆。美国联邦原拨款期限在星期五（12月11日）午夜截止，参议院在这数小时前，以82票比14票批准了众议院两天前通过的新拨款法案。法案已提交美国总统特朗普...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-12 20:55</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261212-10145589" target="_blank" rel="noopener">流亡九年获特赦 加泰独派领袖普伊格德蒙特返西班牙</a>
+                    </h3>
+                    <p class="article-summary">2017年领导加泰罗尼亚独立运动失败的普伊格德蒙特，在流亡九年后返回西班牙。随着马德里右翼政府逐步成型，他正寻求重振当地的分离主义运动。 路透社报道，普伊格德蒙特（Carles Puigdemont）星期六（12月12日）乘包机从布鲁塞尔抵达巴塞罗那后，随即前往加泰罗尼亚自治区议会，向一早聚集在阳光...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-12 19:59</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261212-10145495" target="_blank" rel="noopener">世界最长寿人瑞辞世 享年117岁</a>
+                    </h3>
+                    <p class="article-summary">（伦敦综合电）经历过两次世界大战、足迹遍及全球并熬过冠病疫情的世界最年长人瑞、英国妇人卡特勒姆，星期四（12月10日）在英格兰一家养老院安详辞世，享年117岁又111天。 根据国际人瑞验证组织长寿探索（Longeviquest）的纪录，卡特勒姆（Ethel Caterham）是人类有记录以来第10长...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-12 19:44</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261212-10144718" target="_blank" rel="noopener">美25州薪资福利系统遭网袭 特朗普限联邦机构90天内完成网安自检</a>
+                    </h3>
+                    <p class="article-summary">（华盛顿综合电）美国25个州的政府薪资与失业保险福利系统本周接连遭到网络袭击，白宫星期五（12月11日）发布总统备忘录，要求联邦各民事机构在90天内，对网络系统展开安全风险测试，评估自身脆弱性，并在一年内拟定计划逐步淘汰过时系统。 美国总统特朗普在备忘录中指出，美国一些关键基础设施所依赖的许多数码系...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-12 19:19</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261212-10145360" target="_blank" rel="noopener">以媒：以色列驻美大使将辞职</a>
+                    </h3>
+                    <p class="article-summary">以色列媒体报道，以色列驻美国大使莱特已告知新任总理艾森科特，他打算在未来几周内辞去驻美大使职务。 新华社引述以色列《国土报》星期五（12月11日）的报道称，消息人士透露，艾森科特政府正在考虑的驻美大使候选人，包括以色列外交官塔勒·贝克尔（Tal Becker）和前空军司令阿米尔·埃谢尔（Amir E...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-12 18:36</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261212-10145169" target="_blank" rel="noopener">路透社：黄乐离职后仍通过上海关联公司遥控超速国际</a>
+                    </h3>
+                    <p class="article-summary">处于英伟达晶片走私风波核心的中国女商人黄乐，虽在2025年8月就辞去新加坡云计算公司超速国际的职务，但随后数月仍通过上海关联企业深度参与并实际控制超速国际的业务，直到今年5月在公司内讧中被逐出局。 路透社星期六（12月12日）根据知情人士及公司记录报道这个最新内幕。报道指，黄乐辞去超速国际（Mega...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-12 18:05</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261212-10145044" target="_blank" rel="noopener">乌青年将基辅防空战搬上电脑荧幕</a>
+                    </h3>
+                    <p class="article-summary">在家乡基辅经历了俄罗斯的大量毁灭性轰炸后，一名乌克兰游戏开发者萌生了一个念头：将这座城市复杂的防空网络制作成电脑游戏，并配备乌克兰首都的三维渲染画面。 路透社报道，29岁的亚历山大·别尔季舍夫（Oleksandr Berdyshev）计划在12月31日发布这款游戏。在这款名为《基辅2027》（Kyi...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-12 17:59</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261212-10145004" target="_blank" rel="noopener">美参院下周质询对华晶片出口漏洞 商务部长卢特尼克卸责财长贝森特</a>
+                    </h3>
+                    <p class="article-summary">（华盛顿综合讯）美国国会参议院下周将就政府执行对华晶片出口管制的情况展开问责，面对议员不满，商务部长卢特尼克试图先发制人，将高端晶片流入中国的责任推给长年政敌——财政部长贝森特。 卢特尼克将于下星期四（12月17日）出席参议院银行委员会听证会。美国政治新闻网站Punchbowl News及美国有线电...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-12 16:45</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261212-10144708" target="_blank" rel="noopener">数百粉丝献花悼念日本网红小猴Punch</a>
+                    </h3>
+                    <p class="article-summary">曾因怀抱毛绒玩具寻求陪伴而俘获全球网民心的日本小猴Punch日前突然离世，数百名含泪的粉丝星期六（12月12日）手捧鲜花和水果，涌向他生前所在的动物园悼念。小猕猴Punch星期五（11日）因疑似肠道感染在接受治疗期间去世，年仅1岁4个月。它的死讯在日本国内外引发广泛哀痛，并登上国际媒体头条。53岁上...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-12 10:30</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4107462033982978?f=rss" target="_blank" rel="noopener">《复仇者联盟5》驰援中国电影院｜焦点分析</a>
+                    </h3>
+                    <p class="article-summary">文｜王毓婵 编辑｜乔芊 12月10日，“钢铁侠”小罗伯特·唐尼、“美国队长”克里斯·埃文斯、“雷神”克里斯·海姆斯沃斯和漫威影业总裁凯文·费奇都来到了中国上海。 迪士尼供图 他们带来的是《复仇者联盟5》。这部电影将于12月16日在中国内地公映，甚至比北美还早两天。中国内地观众将成为全球首批观看这部电...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-12 09:13</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4108550207473416?f=rss" target="_blank" rel="noopener">9点1氪丨苹果推出托管式分期购iPhone机制，逾期未还款手机将受限；OpenAI或于2027年初IPO；B站因电诈问题被约谈</a>
+                    </h3>
+                    <p class="article-summary">今日热点导览 Anthropic CEO：黄仁勋、扎克伯格不懂AI Meta宣布推出“大脑感知解码器” 羽绒服抽检充绒量不足，知名户外品牌火柴棍被消协点名 山姆回应闲鱼150元开会员：无法进店不予负责 财政部拟于12月18日续发1100亿元3年期附息国债 一年两针长效HIV预防药国内获批 TOP 3...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-12 08:44</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/375291" target="_blank" rel="noopener">GPT-6.3 Astra发布，解锁音频理解；央视曝光 AI 短剧课程骗局；《GTA 6》获 TGA 2026 年度游戏｜极客早知道</a>
+                    </h3>
+                    <p class="article-summary">OpenAI 最强 AI 模型：GPT-6.3 Astra 速度飙升 25%，首次解锁原生音视频理解 12 月 12 日消息，OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra，官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领域全面拓展能力边界。 GPT‑6.3 A...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-12 00:37</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/375290" target="_blank" rel="noopener">爆款沉淀一年半后，小米眼镜想帮 AI 看清你</a>
+                    </h3>
+                    <p class="article-summary">去年 6 月，初代小米 AI 眼镜上市，成为了智能眼镜行业内的爆款。据小米后来公布的数据，原本按三个月准备的货，20 多天就卖完了。按 IDC 今年 3 月发布的 2025 全年数据，在中国不带屏的音频和拍摄眼镜里，「小米依旧占据主要份额，华为、雷鸟、界环跟随其后」。但这并不代表初代小米眼镜是一款完...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-11 19:44</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/375287" target="_blank" rel="noopener">杨慧：AI 的下一次提速，可能来自量子计算</a>
+                    </h3>
+                    <p class="article-summary">作者｜汤一涛 编辑｜靖宇 过去一年，大模型正在给机器人装上「大脑」。谷歌 DeepMind 今年 7 月发布的 Gemini Robotics 2，已经能控制人形机器人的五指灵巧手打结、封密封袋；Physical Intelligence 在 4 月发布的 &pi;0.7，能在没见过的环境里听懂指令...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-11 17:12</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4107572667647490?f=rss" target="_blank" rel="noopener">「一票难求」的珠海航展，我们走了100+展位，看了些什么？｜直击2026珠海航展</a>
+                    </h3>
+                    <p class="article-summary">今年的珠海航展，多少有点“费腿”。 12月7日，第十六届中国国际航空航天博览会在珠海国际航展中心开幕。本届航展主展区展馆增至14个，室内展览面积近15万平方米。同时设置莲洲无人装备展示区、高栏港海上装备展示区，首次形成“一展三区”的整体布局。 官方数据显示，本届航展吸引来自近50个国家和地区的超11...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-11 16:37</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4107566854227463?f=rss" target="_blank" rel="noopener">大模型公司，开始重金雇人省钱</a>
+                    </h3>
+                    <p class="article-summary">智能涌现 &nbsp; 文｜赵芮 编辑｜张雨忻 &nbsp; 求中得上 今年秋招，一直在Infra方向实习的李亦鑫（化名）几乎没为找工作发愁。&nbsp; 李亦鑫是国内Top2院校的研究生，一直在算力资源管理、集群调度等方向实习，也就是“如何提高算力的利用效率”。7月底开始面试，8月就拿到了满意的O...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-11 16:10</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4107441482991362?f=rss" target="_blank" rel="noopener">数字游牧 2.0时代，一个人是起点，一群人才是答案</a>
+                    </h3>
+                    <p class="article-summary">在山岚与茶香之间醒来，打开电脑，让几个 AI 智能体分头处理设计、代码与客户服务；上午在家中改产品，下午飞往宁波，和新朋友聊一个刚冒出来的想法。工作不再被一间办公室定义，生活也不再被一条通勤路线切割——一个人、一台电脑、一套 AI 工具，就是一家完整运转的公司。 他们有一个共同的名字：数字游民。智联...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-11 15:23</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4107346188305928?f=rss" target="_blank" rel="noopener">对话鹰角CEO丨拿下Google Play年度游戏，对终末地来说只是开始</a>
+                    </h3>
+                    <p class="article-summary">文丨果脯 12月9日，《明日方舟：终末地》（后称「终末地」）宣布了与《流浪地球3》的联动企划。 终末地与《流浪地球3》联动KV 后者的含金量自不必多说，而考虑到影片上线时间与游戏一周年相近，鹰角指不定也在憋着什么大狠活——就像他们元旦办个音乐会，都要把汉斯·季默都拎过来，下个2.0大版本还要把本家强...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-11 15:18</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4107482915849735?f=rss" target="_blank" rel="noopener">在 36氪AI测评圈子，找一群真正在用 AI 的同路人</a>
+                    </h3>
+                    <p class="article-summary">这两年用 AI，最真实的感受大概就一个字：快。 周一刚摸清一个工具的脾气，这周刷手机，首页又冒出三个“号称彻底颠覆工作流”的新产品；昨天刚把一套提示词调明白，今早一睁眼，模型又更新了一代。 有时候睡一觉起来，甚至有种“昨天白学了”的错觉。 工具越出越多，收藏夹也越塞越满。微信和小红书里躺着几十篇“保...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-11 10:44</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4107203287057920?f=rss" target="_blank" rel="noopener">四成收入不靠打赏，斗鱼如何在周期底部获得向上空间？</a>
+                    </h3>
+                    <p class="article-summary">游戏直播行业悄然生变，从“规模扩张期的同质竞争”转向“存量期的效率竞争与生态位竞争”。在此大背景下，平台纷纷开启业务模式转轨。 12月8日，斗鱼发布2026年第三季度未经审计财务报告，总营收达到7.17亿元。其中，创新业务、广告及其他收入3.15亿元，占总收入的40.8%，继续保持对总收入的稳定贡献...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-11 09:43</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4107161380701699?f=rss" target="_blank" rel="noopener">36氪首发丨复旦团队做二维存储芯片完成近亿元天使轮融资，顶级财投及多家产业方下注</a>
+                    </h3>
+                    <p class="article-summary">作者&nbsp;|&nbsp;乔钰杰 编辑&nbsp;|&nbsp;袁斯来 本文约4100字，建议阅读10分钟&nbsp; 硬氪获悉，二维存储平台企业「长缨超存」近日完成近亿元天使轮融资，由某顶级机构领投，石溪资本、联想创投、复容投资跟投。融资资金将主要用于技术研发及量产迭代。 长缨超存成立于202...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-11 08:21</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/375238" target="_blank" rel="noopener">小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起</a>
+                    </h3>
+                    <p class="article-summary">Anthropic 首席执行官达里奥&middot;阿莫代伊当选《时代》2026 年度人物 12 月 10 日，《时代》杂志公布 2026 年度人物，Anthropic 联合创始人兼首席执行官达里奥&middot;阿莫代伊当选。杂志认为，阿莫代伊及其领导的 Anthropic 已成为全球人工智能竞赛...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-11 08:19</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4107078437308163?f=rss" target="_blank" rel="noopener">8点1氪丨大众汽车员工主动离职奖36万元；李飞飞出任AMD副总裁</a>
+                    </h3>
+                    <p class="article-summary">今日热点导览 贾跃亭现金薪酬降低至美国加州最低工资标准 摩根大通成立AI实验室，开发用于金融市场的“基础模型” Kimi将发首款Flash模型，能用国产芯片推理 英伟达CFO克雷斯担任临时CEO的11天赚取2025万美元 王兴兴称非常看好太空算力，太空算力让人类变成星际文明 TOP3大新闻 大众汽车...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-10 21:03</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/375235" target="_blank" rel="noopener">字节、阿里、Sand.ai，AI 视频打响新一轮商业化战争</a>
+                    </h3>
+                    <p class="article-summary">作者｜Moonshot 编辑｜郑玄 在通用大模型领域，OpenAI、Anthropic 和 Google（OAG）常被称为全球大模型的「御三家」。 到了 2026 年底，国产视频模型也出现了类似的竞争故事。今年风光了一整年的 Seedance，迎来了两个强劲的挑战者：Sand.ai 的 MAGI-2...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-10 20:18</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/375233" target="_blank" rel="noopener">70 亿美元估值，一年半翻 10 倍，这家公司要做给 Agent 做「谷歌」</a>
+                    </h3>
+                    <p class="article-summary">作者｜Wildcard 编辑｜靖宇 为验证一家刚拿到天价融资的初创公司到底有什么壁垒，我在终端里花五分钱跑了一次接口请求。 输入一长串自然语言，让它去找「独立工程师分析传统关键词搜索，为何对 AI Agent 和 RAG 失效的博客」。1.83 秒后，屏幕跳出 5 条 JSON 格式的结果。里面没有...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-10 19:24</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/375231" target="_blank" rel="noopener">当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」</a>
+                    </h3>
+                    <p class="article-summary">今年的 AWS re:Invent 上，风头最盛的明星之一，是一只「鸭子」——开源数据库 DuckDB。在数据分析师和开发者圈子里，它早就小有名气，但这一次待遇明显不一样了：DuckLAB 联合创始人 Hannes Mühleisen 连续两天登上大会主舞台。AWS CEO Matt Garman ...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-10 19:07</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/375230" target="_blank" rel="noopener">一只售价 1100 元的蝴蝶，让我们重新看了看硬件行业</a>
+                    </h3>
+                    <p class="article-summary">硬件越来越像机器人，做它的人却不像工程师了。作者｜Li Yuan编辑｜郑玄没有螺旋桨的嗡鸣，也没有任何绳索牵引，一只扑翼仿生蝴蝶就这样扇着轻薄的翅膀，晃晃悠悠飞进了会场半空。这是地瓜机器人 DDC 2026 首届黑客松的决赛现场——近 3000 人报名，筛出 124 位选手在会场里限时 48 小时把...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-10 15:23</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/375204" target="_blank" rel="noopener">新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」</a>
+                    </h3>
+                    <p class="article-summary">作者｜Moonshot 编辑｜郑玄 现在，生成一段 15 秒的 AI 视频，最低只要 1 元多。 12 月 8 日，TapNow 全网同步首发上线了新一代国产视频模型 HappyWan Prime。按照 TapNow 此次推出的限时优惠，每秒视频生成仅需消耗 5 Tapies，叠加年包折扣后，生成一...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">极客公园</span>
+                        <span class="article-time">2026-12-10 08:16</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="http://www.geekpark.net/news/375151" target="_blank" rel="noopener">英伟达将 CEO 黄仁勋的年薪降至 1 美元；《流浪地球 3》首支片段发布：华为成独家手机合作伙伴；李飞飞出任 AMD 首席科学家｜极客早知道</a>
+                    </h3>
+                    <p class="article-summary">英伟达将 CEO 黄仁勋的年薪降至 1 美元，2028 财年结束前无任何奖金 12 月 10 日，英伟达提交的一份文件中宣布，黄仁勋的年度基本工资将降至 1 美元，并且在 2028 财年结束前，不再领取任何额外的现金激励或股权奖励。 在之前的三个财年里，黄仁勋每年的总薪酬都超过 3,400 万美元（...</p>
+                </article>
+                </div></section>
+        <section id="奇思妙想" class="category-section">
+            <div class="category-header">
+                <h2>奇思妙想</h2>
+                <p class="category-desc">每天吸收些稀奇古怪的知识，期待引发后续的灵机一动。</p>
+            </div>
+            <div class="articles-grid">
+        
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-12 15:53</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices" target="_blank" rel="noopener">如何看待可穿戴设备给出的健康建议？</a>
+                    </h3>
+                    <p class="article-summary">自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-12 14:40</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/120297" target="_blank" rel="noopener">2026 全球主流 AI 大模型实测盘点</a>
+                    </h3>
+                    <p class="article-summary">从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">知乎日报</span>
+                        <span class="article-time">2026-12-12 00:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://daily.zhihu.com/story/9794607" target="_blank" rel="noopener">如何评价《流浪地球 3》首支片段？</a>
+                    </h3>
+                    <p class="article-summary">非常有意思的预告片，信息量很足 我们可以（完全不负责任地）从物理角度去揣度可能的剧情和设想是什么，关键就是预告片 3:35 - 4:00 这一段对话： MOSS 一旦拿到了火种计划的权限，就拿到了无限制调用全球任何资源的权力，军事、能源、算力，目的只有一个，把能代表人类文明的数据，构建成一个以光子为...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">知乎日报</span>
+                        <span class="article-time">2026-12-12 00:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://daily.zhihu.com/story/9794608" target="_blank" rel="noopener">人类历史上衰落速度最快的城市是哪个？</a>
+                    </h3>
+                    <p class="article-summary">个人认为是普里皮亚季。普里皮亚季的崛起用了 16 年，它从一片荒原变成苏联最具活力的原子城。而它的衰落，也仅仅用了 48 个小时。从 1986 年 4 月 26 日凌晨的那一声巨响开始，这座拥有近 5 万人口、设施完备的模范城市，在两天内彻底被清空，从此被辐射与死寂包裹，再也没有恢复生机。 如今的普...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">知乎日报</span>
+                        <span class="article-time">2026-12-12 00:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://daily.zhihu.com/story/9794611" target="_blank" rel="noopener">印象中秦地干旱苍莽，《蒹葭》却把它写得烟水迷离，为什么？</a>
+                    </h3>
+                    <p class="article-summary">今年上半年，第四纪研究公布了一个先秦时期，关中平原东部的水文地貌变化。说关中中部存在一个古代湖泊，结合《吕氏春秋》、《山海经》、《穆天子传》的可能性地理记载，今命名为【阳华古湖】，自 7000 年前的仰韶时期便已经存在，在春秋时期还能保持一个大湖的形态，到了战国逐步萎缩分解为东西二湖，在西汉中期逐步...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">知乎日报</span>
+                        <span class="article-time">2026-12-12 00:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://daily.zhihu.com/story/9794621" target="_blank" rel="noopener">古代有哪些政权之间存在着面积不小的荒芜隙地？</a>
+                    </h3>
+                    <p class="article-summary">举一个南亚史的例子，完美符合题目要求。原本是国家千年以来的政治中心，诞生了著名的古都，却最终陷入了长期的荒废，沦为政权间的间隙地带。 这片土地就是斯里兰卡岛北部的罗阇罗陀地区，僧伽罗民族曾在这里缔造了古老繁荣的文明，相当于华夏的中原地区。古都阿努拉达普拉、波隆纳鲁瓦也可大致类比为长安、洛阳在中国的地...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-11 18:43</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/120420" target="_blank" rel="noopener">本周看什么 | 最近值得一看的 11 部作品</a>
+                    </h3>
+                    <p class="article-summary">☕️TL;DR近期佳作推荐：[韩剧]第二个信号、[电影]目击者约瑟芬、[电影]悲惨世界、[英剧]斯特莱克探案集：奔跑的坟墓、[美剧]伦敦只有谋杀、[英剧]账单全包、[电影]蚊子杯：最后一役、[电影]荒 ...查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-11 15:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/84834" target="_blank" rel="noopener">Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案</a>
+                    </h3>
+                    <p class="article-summary">Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-11 10:45</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/118462" target="_blank" rel="noopener">AI 时代，孩子还需要培养阅读能力吗？</a>
+                    </h3>
+                    <p class="article-summary">人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-11 08:43</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/120372" target="_blank" rel="noopener">派早报：小米推出多款新品等</a>
+                    </h3>
+                    <p class="article-summary">大上科技发布彩色墨水屏手机投屏器 Link2C 等。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-10 14:10</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/117393" target="_blank" rel="noopener">一日一技｜借 ESP8266 实现 NAS 远程开机</a>
+                    </h3>
+                    <p class="article-summary">用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-10 11:32</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/93614" target="_blank" rel="noopener">冬天也不用裹成球，这是你需要了解的冬季穿衣指南</a>
+                    </h3>
+                    <p class="article-summary">你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-10 08:15</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/120288" target="_blank" rel="noopener">派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等</a>
+                    </h3>
+                    <p class="article-summary">字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-09 17:30</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/120244" target="_blank" rel="noopener">大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法</a>
+                    </h3>
+                    <p class="article-summary">在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...查看全文</p>
+                </article>
+                </div></section>
+    </main>
+
+    <footer>
+        <p>互联网新闻聚合 · 2026-12-12 · 数据来源：36Kr / 虎嗅 / 少数派 等</p>
+    </footer>
+</body>
+</html>
