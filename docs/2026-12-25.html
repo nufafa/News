@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>互联网新闻聚合 - 2026-12-25</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+            background: #f5f5f7;
+            color: #1d1d1f;
+            line-height: 1.6;
+        }
+
+        /* 顶部导航 */
+        header {
+            background: rgba(255,255,255,0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 0 24px;
+        }
+
+        .header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 56px;
+        }
+
+        .site-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1d1d1f;
+            letter-spacing: -0.3px;
+        }
+
+        .site-date {
+            font-size: 13px;
+            color: #86868b;
+        }
+
+        nav {
+            display: flex;
+            gap: 4px;
+        }
+
+        .nav-item {
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            color: #1d1d1f;
+            text-decoration: none;
+            transition: background 0.2s;
+            font-weight: 500;
+        }
+
+        .nav-item:hover {
+            background: #f5f5f7;
+        }
+
+        /* 主内容区 */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 32px 24px;
+        }
+
+        /* 分类区块 */
+        .category-section {
+            margin-bottom: 48px;
+        }
+
+        .category-header {
+            margin-bottom: 20px;
+        }
+
+        .category-header h2 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1d1d1f;
+            letter-spacing: -0.5px;
+            margin-bottom: 6px;
+        }
+
+        .category-desc {
+            font-size: 15px;
+            color: #86868b;
+        }
+
+        /* 文章网格 */
+        .articles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            gap: 16px;
+        }
+
+        /* 文章卡片 */
+        .article-card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: 1px solid rgba(0,0,0,0.06);
+        }
+
+        .article-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+        }
+
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+
+        .article-source {
+            background: #f0f0f5;
+            color: #6e6e73;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 3px 10px;
+            border-radius: 10px;
+        }
+
+        .article-time {
+            font-size: 12px;
+            color: #86868b;
+        }
+
+        .article-title {
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 1.5;
+            margin-bottom: 8px;
+        }
+
+        .article-title a {
+            color: #1d1d1f;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .article-title a:hover {
+            color: #0071e3;
+        }
+
+        .article-summary {
+            font-size: 14px;
+            color: #6e6e73;
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        /* 页脚 */
+        footer {
+            text-align: center;
+            padding: 32px 24px;
+            color: #86868b;
+            font-size: 13px;
+            border-top: 1px solid rgba(0,0,0,0.06);
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            .header-inner { flex-direction: column; height: auto; padding: 12px 0; gap: 8px; }
+            nav { flex-wrap: wrap; justify-content: center; }
+            .articles-grid { grid-template-columns: 1fr; }
+            .category-header h2 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <div>
+                <div class="site-title">📰 互联网新闻聚合</div>
+            </div>
+            <nav>
+                <a href="#互联网资讯" class="nav-item">互联网资讯</a>
+<a href="#奇思妙想" class="nav-item">奇思妙想</a>
+
+            </nav>
+            <div class="site-date">更新于 2026-12-25 12:48</div>
+        </div>
+    </header>
+
+    <main>
+        
+        <section id="互联网资讯" class="category-section">
+            <div class="category-header">
+                <h2>互联网资讯</h2>
+                <p class="category-desc">整合互联网资讯媒体，偏重于前端科技、电子硬件、手机应用。</p>
+            </div>
+            <div class="articles-grid">
+        
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-25 11:06</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261225-10204628" target="_blank" rel="noopener">东京23区拟放宽大学扩招限制</a>
+                    </h3>
+                    <p class="article-summary">东京23区大学扩招限制将于2028年3月底到期，日本拟将扩招例外范围从人工智能（AI）等信息类理工科延伸至半导体等成长产业，同时重点探讨将限招制度延长五年。共同社引述多名相关人士报道，日本政府将在专家会议汇总报告后，细化允许扩招的院系与条件。该限制源于2018年通过的《地区大学振兴法》及政令，旨在遏...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-25 10:22</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4127019412953858?f=rss" target="_blank" rel="noopener">最前线丨AI烹饪品牌虎一科技收购纽交所上市公司旗下品牌</a>
+                    </h3>
+                    <p class="article-summary">图源/企业 本文约1400字，建议阅读3分钟 作者丨欧雪 编辑丨袁斯来 无线温度探针的行业座次正在重排。 硬氪获悉，AI烹饪品牌虎一科技（Typhur）已与美国纽交所上市公司Traeger, Inc.（NYSE: COOK）签署正式收购协议，将收购无线温度探针品类开创者MEATER。交易完成后，虎一...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-25 10:20</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261225-10204515" target="_blank" rel="noopener">驻日美军五年分摊费破纪录 日本出资百亿美元</a>
+                    </h3>
+                    <p class="article-summary">日本政府星期五（12月25日）宣布，未来五年将大幅提高驻日美军驻扎费用分摊，增幅超过50%，总额达创纪录的1.66万亿日元（约133亿新元）。这项被称为“东道国支援”（host nation support）的出资将涵盖2027至2031财年，高于此前五年约1.05万亿日元的规模。路透社报道指，日本...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-25 09:57</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261225-10204488" target="_blank" rel="noopener">罕见风暴袭澳洲东海岸 悉尼料迎2007年来最冷圣诞</a>
+                    </h3>
+                    <p class="article-summary">澳大利亚东海岸周五遭遇狂风暴雨袭击，悉尼在风雨交加中迎来20年来最冷的圣诞节之一。澳洲气象局指出，星期五（12月25日）上午悉尼沿海地区录得高达每小时117公里（约72英里）的阵风，建议公众避免前往悉尼举世闻名的海滩。在南半球盛夏期间，到海滩戏水原本是当地传统的圣诞节消遣。 12月25日，悉尼勃朗特...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-25 09:37</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261225-10204471" target="_blank" rel="noopener">特朗普：乌克兰将很快获得美“爱国者”导弹</a>
+                    </h3>
+                    <p class="article-summary">美国总统特朗普周四说，乌克兰将通过北约盟友接收一批新的美国“爱国者”防空导弹，并称基辅目前“迫切”需要这类拦截装备。特朗普星期四（12月24日）在佛罗里达州海湖庄园回应彭博社记者提问时说，美国将把导弹运往欧洲和北约，由北约出资购买，再设法向乌方提供爱国者系统。此前数日，俄罗斯对乌克兰发动大规模无人机...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-25 09:03</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261225-10204425" target="_blank" rel="noopener">特朗普称已签无烟煤100%关税令 贸易伙伴设上限</a>
+                    </h3>
+                    <p class="article-summary">美国总统特朗普星期四（12月24日）在社媒平台Truth Social发文说，已正式签署对进口无烟煤（anthracite coal）征收100%关税的文件，称此举将带动美国煤矿繁荣发展，同时强化国家安全，并向美国煤矿工人致以节日问候。特朗普早在12月21日便预告这项措施。白宫随后发布的总统公告显示...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-25 08:23</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261225-10204376" target="_blank" rel="noopener">2026年最后一场超级月亮伴圣诞</a>
+                    </h3>
+                    <p class="article-summary">逼近近地点之际，2026年最后一场，也是视直径与亮度均居首位的超级月亮点亮全球夜空。12月满月又称“寒月”（Cold Moon），于星期四（12月24日）英国时间平安夜凌晨达至最圆。它较年内其余满月更靠近地球，视觉上比其他超级月亮更大、更亮，是年末颇受瞩目的天象。即便到了星期五（25日）圣诞节当天，...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-25 08:07</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4126886746905345?f=rss" target="_blank" rel="noopener">8点1氪丨宏胜多部门降薪，娃哈哈一员工实发月工资8.61元；追觅确认重返CES；美股全线收涨，Anthropic创上市新高</a>
+                    </h3>
+                    <p class="article-summary">今日热点导览 曝字节跳动Seed吴永辉即将离职 追觅考虑变卖旗下人形机器人公司？魔法原子：正在核查事实 百度、光环新网等入股芯展速 苹果OLED触控屏新款MacBook Pro销量低迷 软银与SpaceX就Starlink Mobile V2签署协议 TOP3大新闻 宏胜多部门降薪，娃哈哈新的董事会...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-25 07:52</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261225-10204340" target="_blank" rel="noopener">特朗普：不会否决美晶片出口管制法案</a>
+                    </h3>
+                    <p class="article-summary">美国总统特朗普周四说，他不会否决国会刚刚通过的晶片出口管制法案，尽管他对部分条款有所保留，且北京方面已发出强烈反制警告。 特朗普星期四（12月24日）在华盛顿回应媒体询问时说，法案刚送抵白宫，他会在圣诞节前审阅并签署。他此前接受美国全国广播公司（NBC）访问时坦言，法案“可能引发很多麻烦”，但不会动...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-25 07:29</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261225-10204308" target="_blank" rel="noopener">教宗平安夜吁团结 喻今时如冷战巅峰</a>
+                    </h3>
+                    <p class="article-summary">教宗良十四世星期四（12月24日）晚在圣彼得大教堂主持平安夜弥撒，带领全球约14亿天主教徒迎圣诞。 他以“千头万绪”形容当前局势，把地缘政治紧张比作1960年代冷战巅峰，呼吁世人以分享、仁爱、谦卑与自我奉献回应时代。这位上任19个月的美国籍教宗，曾批评全球领导层走向，并恳请结束乌克兰、伊朗和加沙冲突...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-25 06:52</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261225-10204261" target="_blank" rel="noopener">特朗普将签对华晶片出口管制法案四大看点</a>
+                    </h3>
+                    <p class="article-summary">美国总统特朗普表态将签署全面整顿出口管制的对华人工智能（AI）晶片法案，料加剧中美紧张局势并牵动全球半导体供应链。1.国会扩权制约 未来松绑更难法案扩大国会在先进晶片出口规则变更上的审查角色，收紧过去主要由商务部主导的裁量空间。据英伟达8月声明，其销往中国数据中心的晶片营收已近乎为零，但新制仍可能提...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">《联合早报》-国际-即时</span>
+                        <span class="article-time">2026-12-25 06:12</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://www.zaobao.com.sg/news/world/story20261225-10204241" target="_blank" rel="noopener">特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制</a>
+                    </h3>
+                    <p class="article-summary">美国总统特朗普星期四（12月24日）表态将签署一项旨在限制中国获取美国先进人工智能（AI）晶片的法案，令中美经贸关系再添变数。中国驻美大使馆随即发出警告，称若美方不停止推进相关立法，中方将采取坚决反制措施。路透社此前也披露，若法案生效，北京正评估扩大稀土出口管制，甚至全面禁止出口的可能性。特朗普在接...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-24 18:22</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4126057427489541?f=rss" target="_blank" rel="noopener">押注“猛禽”路线��整机预计明年Q1下线，「火圣宇航」完成近亿元A轮融资｜36氪首发</a>
+                    </h3>
+                    <p class="article-summary">12月23日凌晨，SpaceX星舰完成第16次试飞，超级重型助推器与星舰飞船首次在同一次任务中实现两级完整回收。 从“收得回来”到“反复使用”，发动机是核心环节。星舰两级搭载的猛禽发动机采用全流量补燃循环，将驱动涡轮后的燃气全部送入主燃烧室继续燃烧，有利于减少能量损失，使发动机性能最优；液氧甲烷不易...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-24 18:11</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4124877276877568?f=rss" target="_blank" rel="noopener">京东抄底「救追觅」，价格50亿</a>
+                    </h3>
+                    <p class="article-summary">文｜任彩茹 编辑｜乔芊 过去数月内，“救追觅”这件事又急迫，又无解——地方国资希望外部的市场化资金先进入，但后者也希望前者能先注资、给些安全感，“就这样僵持。” 直到京东被拉进局内。据36氪了解，此前一段时间，京东已经在考虑救追觅一事，但因为资金缺口大、需要足够多的前置条件，一级市场的投资人们普遍认...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-24 13:10</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4125767776686857?f=rss" target="_blank" rel="noopener">最前线|大疆举办无人机遗产保护成果展，用无人机航测技术为世界遗产建档</a>
+                    </h3>
+                    <p class="article-summary">12月22日，以“文化遗产中的智绘守望”为主题的哈尼梯田三维数字化建档暨无人机遗产保护成果展在元阳哈尼梯田开展。 当天，大疆高精度测绘无人机 Matrice 4E 在哈尼梯田田埂间起飞，几十分钟内便精准采集到多依树等遗产区的田埂、道路、水沟及村落等地表细节，以毫米级分辨率为哈尼梯田构筑“数字档案”，...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-24 08:08</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4125472531452417?f=rss" target="_blank" rel="noopener">8点1氪丨黄仁勋着手规划英伟达接班人；国内机票价格大跳水，部分航班打0.7折；京东上线追觅年终清仓专题页</a>
+                    </h3>
+                    <p class="article-summary">今日热点导览 OpenAI强制推理研究安全审批，三个月暂停输出41次 12月DDR5现货价格，下跌16% 蔚来公司与宁德时代全面深化战略合作 英伟达2026年AI投资700亿美元，分析师称2027年或踩刹车 燕麦奶网红品牌Oatly 2亿元出售中国业务 TOP3大新闻 黄仁勋着手规划英伟达接班人，正...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-24 07:38</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4124909538497286?f=rss" target="_blank" rel="noopener">36氪研究院 | 2026年中国量子科技产业研究报告</a>
+                    </h3>
+                    <p class="article-summary">当前，新一轮科技革命与产业变革加速演进，量子科技作为具备颠覆性潜力的前沿方向，已成为全球科技竞争的战略制高点，各国纷纷出台专项规划、持续加大资源投入，抢占技术与产业先机。我国将量子科技纳入“十五五”未来产业前瞻布局，并明确提出推动量子科技等产业成为“新的经济增长点”。从产业进展看，量子计算多路线并行...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-23 21:36</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4124850594042376?f=rss" target="_blank" rel="noopener">海蓝之谜押注临床抗老，雅诗兰黛能否靠高端护肤重回增长？｜最前线</a>
+                    </h3>
+                    <p class="article-summary">36氪获悉，12月10日至13日，海蓝之谜在第二十一届中国医师协会皮肤科医师年会暨全国美容皮肤科学大会（CDA）上，公布了「奇迹夜间抗老」系列的最新临床研究结果。与过去围绕核心成分神奇活性精萃（Miracle Broth）的科研叙事不同，这次品牌将完整产品作为研究对象，直接与热玛吉进行功效对比。 按...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-23 18:43</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4124681232257033?f=rss" target="_blank" rel="noopener">在乌兰察布，揭开中国大模型公司的算力版图</a>
+                    </h3>
+                    <p class="article-summary">&nbsp; 文｜李炤锋 编辑 | 张雨忻 &nbsp; “这几家客户里，最大的是字节。像我们这样的厂商，很多都靠字节养着。” &nbsp; 谈起国内哪家大模型公司对机房的需求最大，一家AI数据中心（AIDC）运营商的相关负责人陈岩（化名）这样说。在乌兰察布，除了字节，大量租用机房的还有阿里、腾讯、...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">36氪</span>
+                        <span class="article-time">2026-12-23 18:22</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://36kr.com/p/4124616297320454?f=rss" target="_blank" rel="noopener">面壁智能首届Tech Day：端侧AI开始算商业账</a>
+                    </h3>
+                    <p class="article-summary">12月23日，面壁智能与OpenBMB在北京举办首届技术开放日，亮相了原生全双工全模态智能体模型MiniCPM-o 5.5，以及软硬件一体化的端侧智能生产系统AgentCPM，并披露了利用AI自主研发训练框架、优化计算算子和适配芯片的最新进展。 过去几年，大模型行业的竞争主要发生在云端，模型厂商通过...</p>
+                </article>
+                </div></section>
+        <section id="奇思妙想" class="category-section">
+            <div class="category-header">
+                <h2>奇思妙想</h2>
+                <p class="category-desc">每天吸收些稀奇古怪的知识，期待引发后续的灵机一动。</p>
+            </div>
+            <div class="articles-grid">
+        
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-25 10:24</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/119962" target="_blank" rel="noopener">怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm</a>
+                    </h3>
+                    <p class="article-summary">这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-25 08:49</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/121513" target="_blank" rel="noopener">派早报：腾讯混元发布 Hy4.1 flash 模型等</a>
+                    </h3>
+                    <p class="article-summary">智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">知乎日报</span>
+                        <span class="article-time">2026-12-25 00:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://daily.zhihu.com/story/9794891" target="_blank" rel="noopener">麦田怪圈的真相是什么？</a>
+                    </h3>
+                    <p class="article-summary">麦田怪圈（crop circle）这个事情其实挺有趣的，在古早未解之谜系列里面，它和百慕大三角一直是霸榜前几名的，那我就把这个事情的始末详细的说一说吧。 麦田怪圈的起源，现在公认是 1678 年发生于英国赫特福德郡的“割麦恶魔事件”。 如今几乎所有介绍麦田怪圈的视频或文章，都会提到这张著名的黑白木刻...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">知乎日报</span>
+                        <span class="article-time">2026-12-25 00:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://daily.zhihu.com/story/9794900" target="_blank" rel="noopener">虎皮鹦鹉为什么在中国野外没有形成种群？</a>
+                    </h3>
+                    <p class="article-summary">咋说呢，虎皮确实挺抽象的，既是世界范围内逃逸量最高的宠物鸟之一，又几乎次次都全军覆没，很少能够在原产地以外建立稳定种群。 本人水平有限，暂时也没看到什么相对全面的研究，这个回答就全当抛砖引玉了，希望能有大佬更深入地分析分析。 总的来说，外来宠物鹦鹉由于饲主疏忽或刻意放生等因素进入本地生态环境，是一个...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">知乎日报</span>
+                        <span class="article-time">2026-12-25 00:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://daily.zhihu.com/story/9794904" target="_blank" rel="noopener">明朝状元试卷 2460 字无一涂改，古代的状元放到如今，是什么水平？</a>
+                    </h3>
+                    <p class="article-summary">虽然明代状元试卷迄今只留存这么一件，但清代进士的殿试卷留存至今的并不少，比如重庆图书馆就有 81 份，从顺治到光绪时期的都有，中国第一历史档案馆里的更多。 光绪十五年进士贺涛殿试卷，二甲第五十七名： 光绪二十九年进士陈黻宸殿试卷，二甲第五十二名： 乾隆四十三年进士孙希旦殿试卷，一甲第三名： 如果你觉...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">知乎日报</span>
+                        <span class="article-time">2026-12-25 00:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://daily.zhihu.com/story/9794905" target="_blank" rel="noopener">瞎扯 · 如何正确地吐槽</a>
+                    </h3>
+                    <p class="article-summary">瞎扯 · 曝多家槟榔企业暂停原果收购、代加工下料，槟榔行业进入倒计时了吗？ Q：曝多家槟榔企业暂停原果收购、代加工下料，槟榔行业进入倒计时了吗？ @大黑蚊子 &nbsp;：我倒是觉得槟榔跟康复新液可以捆绑销售嚼食槟榔，破坏口腔黏膜康复新液漱口，修复口腔黏膜槟榔蟑螂，双郎合璧，榔螂上口 Q：如何看待 ...</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-24 17:30</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/121231" target="_blank" rel="noopener">30 岁开始的养老计划，为了 80 岁还能独立拉屎</a>
+                    </h3>
+                    <p class="article-summary">我想了半天，觉得无论如何，得能自己上厕所。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-24 15:00</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/121329" target="_blank" rel="noopener">给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？</a>
+                    </h3>
+                    <p class="article-summary">如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-24 11:08</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/121024" target="_blank" rel="noopener">震惊瘫坐之余，我们如何思考 AI「神迹」</a>
+                    </h3>
+                    <p class="article-summary">祝你能找到内心当中的平和与安宁。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-24 08:33</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/121384" target="_blank" rel="noopener">派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等</a>
+                    </h3>
+                    <p class="article-summary">AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-23 17:31</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/120381" target="_blank" rel="noopener">从习惯养成的视角，重新设计 2027 年的「年度计划」</a>
+                    </h3>
+                    <p class="article-summary">目标就是用来实现的。计划就是用来完成的。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-23 14:49</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/119597" target="_blank" rel="noopener">怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」</a>
+                    </h3>
+                    <p class="article-summary">从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-23 11:01</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/120623" target="_blank" rel="noopener">使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad</a>
+                    </h3>
+                    <p class="article-summary">Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文</p>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-source">少数派</span>
+                        <span class="article-time">2026-12-22 17:03</span>
+                    </div>
+                    <h3 class="article-title">
+                        <a href="https://sspai.com/post/121233" target="_blank" rel="noopener">社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据</a>
+                    </h3>
+                    <p class="article-summary">除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文</p>
+                </article>
+                </div></section>
+    </main>
+
+    <footer>
+        <p>互联网新闻聚合 · 2026-12-25 · 数据来源：36Kr / 虎嗅 / 少数派 等</p>
+    </footer>
+</body>
+</html>
